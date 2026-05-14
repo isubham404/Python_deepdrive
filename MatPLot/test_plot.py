@@ -5,7 +5,7 @@ y = [10,20,15,25,30]
 
 plt.plot(x, y,
          color='red',
-        #  marker='o',
+         marker='o',
          linestyle='--',
          linewidth=2)
 
